@@ -1,0 +1,22 @@
+[
+    {
+      "serverId": 1,
+      "ip": "198.50.242.103",
+      "port": "7777",
+      "serverName": "ORIGEM ROLEPLAY #1",
+      "onlinePlayers": 0,
+      "maxPlayers": 10,
+      "isAvailable": true,
+      "description": "Acesso Developer"
+    },
+    {
+      "serverId": 2,
+      "ip": "198.50.242.103",
+      "port": "7778",
+      "serverName": "ORIGEM ROLEPLAY #1",
+      "onlinePlayers": 1,
+      "maxPlayers": 1000,
+      "isAvailable": true,
+      "description": "O Recomeço"
+    }
+]
